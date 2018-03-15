@@ -36,6 +36,9 @@ Input:
 * The player drags and drops the ship onto a grid point where the ship is hanging off the grid.<br/>
 * The player clicks a grid point to attack which has already been attacked before.<br/>
 
+**Winning Conditions:**<br/>
+* Successfully destroy all of the opponents ships.
 
-
+**Losing Conditions:**<br/>
+* All ships have been destroyed by the opponent.
 
