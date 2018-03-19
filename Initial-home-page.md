@@ -1,0 +1,1 @@
+This is the new battleship page made by Jack!
