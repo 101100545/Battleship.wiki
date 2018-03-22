@@ -1,3 +1,7 @@
+
+
+***
+
 Those assets are based on the background of battleships. 
 # Bitmap
 * Background image with grid (11*11)
@@ -12,3 +16,4 @@ Those assets are based on the background of battleships.
 # Audios
 * Background music
 * Functional sounds(hit, miss, ending and error/warning)
+
