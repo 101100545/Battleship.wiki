@@ -1,6 +1,6 @@
 We are creating Battleships and this is our team;
 
-Ruibo Yu                        101639803
+Ruibo Yu                        101639803           Team Leader
       
 Nadun Pelpola Kankanamge        101117972  
       
