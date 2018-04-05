@@ -1,19 +1,19 @@
 **DeploymentController.vb**
-•	A module called DeploymentController which is meant to control the players actions during the deployment phase.
-•	Features a public sub HandleDeploymentInput which handles the deployment phase. Explains this is used for placing and confirming the ships placement.
-•	Features a private sub DoDeployClick which helps with deploying ships on the grid. Has minor explanations for code.
-•	Features a public sub DrawDeployment which is said to show the grid and the ships the player can deploy. Has unused/alternate code left in the code as a comment.
-•	Has a private function which is used to select ships from the selection panel.
+*A module called DeploymentController which is meant to control the players actions during the deployment phase.
+*Features a public sub HandleDeploymentInput which handles the deployment phase. Explains this is used for placing and confirming the ships placement.
+8Features a private sub DoDeployClick which helps with deploying ships on the grid. Has minor explanations for code.
+8Features a public sub DrawDeployment which is said to show the grid and the ships the player can deploy. Has unused/alternate code left in the code as a comment.
+8Has a private function which is used to select ships from the selection panel.
 Code gives a very brief summary with what is happening and isn’t not explained very well.
 **DiscoveryController.vb**
-•	A module called DiscoveryController which detects inputs during the discovery phase, which is attacking using left mouse click and looking at the game menu via esc key.
-•	Features a module DoAttack which is responsible for attacking the location the mouse is over, explains that two lines of code are used to calculate the row and columns the mouse is in.
-•	Has a public sub which “draws the game during the attack phase”? This sub only contains the summary quoted before when it comes to documentation.
+*A module called DiscoveryController which detects inputs during the discovery phase, which is attacking using left mouse click and looking at the game menu via esc key.
+*Features a module DoAttack which is responsible for attacking the location the mouse is over, explains that two lines of code are used to calculate the row and columns the mouse is in.
+*Has a public sub which “draws the game during the attack phase”? This sub only contains the summary quoted before when it comes to documentation.
 Code once again gives a very brief summary with what is happening and isn’t not explained very well.
 **EndingGameController.vb**
-•	A module called EndingGameController which the documentation claims is used for handing interactions at the end of the game.
-•	Has a sub DrawEndofGame which is told to show if the player wins or loses.
-•	Features a sub HandleEndOfGameInput which it says is only used to handle an interaction with the player to “read in highSwinGame” likely to mean high scores.
+*A module called EndingGameController which the documentation claims is used for handing interactions at the end of the game.
+*Has a sub DrawEndofGame which is told to show if the player wins or loses.
+*Features a sub HandleEndOfGameInput which it says is only used to handle an interaction with the player to “read in highSwinGame” likely to mean high scores.
 The code only has very small summaries of it’s module and subs and has no documentation within them. However they are rather simple and wouldn’t require much documentation to being with.
 **Gamecontroller.vb**
 •	A module which is said to be responsible for controlling the game by managing user input and showing what is happening.
