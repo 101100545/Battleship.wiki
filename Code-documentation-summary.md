@@ -1,3 +1,5 @@
+# Code documentation summary.
+<br>
 **DeploymentController.vb**
 * A module called DeploymentController which is meant to control the players actions during the deployment phase.
 * Features a public sub HandleDeploymentInput which handles the deployment phase. Explains this is used for placing and confirming the ships placement.
