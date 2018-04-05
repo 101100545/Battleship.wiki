@@ -9,12 +9,12 @@ Code gives a very brief summary with what is happening and isn’t not explained
 * A module called DiscoveryController which detects inputs during the discovery phase, which is attacking using left mouse click and looking at the game menu via esc key.
 * Features a module DoAttack which is responsible for attacking the location the mouse is over, explains that two lines of code are used to calculate the row and columns the mouse is in.
 * Has a public sub which “draws the game during the attack phase”? This sub only contains the summary quoted before when it comes to documentation.
-Code once again gives a very brief summary with what is happening and isn’t not explained very well.
+Code once again gives a very brief summary with what is happening and isn’t not explained very well.<br>
 **EndingGameController.vb**
 * A module called EndingGameController which the documentation claims is used for handing interactions at the end of the game.
 *Has a sub DrawEndofGame which is told to show if the player wins or loses.
 * Features a sub HandleEndOfGameInput which it says is only used to handle an interaction with the player to “read in highSwinGame” likely to mean high scores.
-The code only has very small summaries of it’s module and subs and has no documentation within them. However they are rather simple and wouldn’t require much documentation to being with.
+The code only has very small summaries of it’s module and subs and has no documentation within them. However they are rather simple and wouldn’t require much documentation to being with.<br>
 **Gamecontroller.vb**
 * A module which is said to be responsible for controlling the game by managing user input and showing what is happening.
 * Has a public read only property called CurrentState which “returns the state of the game” and shows “which screen is being used”.
@@ -33,26 +33,26 @@ The code only has very small summaries of it’s module and subs and has no docu
 * Contains a public sub SwitchState which is said to be responsible for changing the state of the game.
 * Contains a public sub EndCurrentState which returns the state to the previous one.
 * Has a public sub SetDifficulty which sets the difficulty for the next game.
-Contains a lot of small subroutines, while most are poorly explained one can get a rough idea using given summaries and looking at nearby code.
+Contains a lot of small subroutines, while most are poorly explained one can get a rough idea using given summaries and looking at nearby code.<br>
 **Gamelogic.vb**
 * A module GameLogic, which contains the main sub which simply calls a handful of other subs with self-explanatory names.
-Code documentation is somewhat redundant and too basic, not every thing is explained however some things have meaning less explanations.
+Code documentation is somewhat redundant and too basic, not every thing is explained however some things have meaning less explanations.<br>
 **GameResources.vb**
 * A module called Gameresources which has no explanation describing the module unlike most other modules, however one can guess that this module is responsible for managing resources used within the game. 
 * Within the Private Sub LoadImages each section is categorized via comments.
 * Explains that public functions GameFont, GameImage, GameSound, GameMusic all get fonts, images sounds and music respectively from the Resources.
 * Numerous subroutines have no documentation at all and a few also have unused code left as comments.
-A module with many small subroutines undocumented.
+A module with many small subroutines undocumented.<br>
 **GameState.vb**
 * Contains the Public Enumeration Gamestate. Explains what the gamestate is used for and what It does, “used to control the actions and view displayed to the player”.
-* Explains all 8 game states with comments.
+* Explains all 8 game states with comments.<br>
 **HighscoreController.vb**
 * A module called HighScoreController which is explained to be responsible for collecting and showing high score data.
-* While summaries are brief and give someone a basic understanding of what each subroutine does.
+* While summaries are brief and give someone a basic understanding of what each subroutine does.<br>
 **MenuController.vb**
 * A module which handles drawing and reacting to user’s inputs within menus.
 * Every subroutine has been given a summary here however the larger more complex subroutines should have more clarification within the code.
-* Some subroutines contain unused code.
+* Some subroutines contain unused code.<br>
 **UtilityFunction.vb**
 * A module containing methods for drawing and interacting with the mouse.
 * Some sub routines have no explanations to them, summaries are minimal and only say what the code does for the most part.
