@@ -4,7 +4,7 @@
 * Features a private sub DoDeployClick which helps with deploying ships on the grid. Has minor explanations for code.
 * Features a public sub DrawDeployment which is said to show the grid and the ships the player can deploy. Has unused/alternate code left in the code as a comment.
 8Has a private function which is used to select ships from the selection panel.
-Code gives a very brief summary with what is happening and isn’t not explained very well.
+Code gives a very brief summary with what is happening and isn’t not explained very well. </br>
 **DiscoveryController.vb**
 * A module called DiscoveryController which detects inputs during the discovery phase, which is attacking using left mouse click and looking at the game menu via esc key.
 * Features a module DoAttack which is responsible for attacking the location the mouse is over, explains that two lines of code are used to calculate the row and columns the mouse is in.
