@@ -1,4 +1,4 @@
-# Code documentation summary.
+# Code documentation summary. #
 <br>
 **DeploymentController.vb**
 * A module called DeploymentController which is meant to control the players actions during the deployment phase.
