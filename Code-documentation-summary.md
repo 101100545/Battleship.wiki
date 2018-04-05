@@ -1,5 +1,5 @@
 **DeploymentController.vb**
-*A module called DeploymentController which is meant to control the players actions during the deployment phase.
+* A module called DeploymentController which is meant to control the players actions during the deployment phase.
 *Features a public sub HandleDeploymentInput which handles the deployment phase. Explains this is used for placing and confirming the ships placement.
 8Features a private sub DoDeployClick which helps with deploying ships on the grid. Has minor explanations for code.
 8Features a public sub DrawDeployment which is said to show the grid and the ships the player can deploy. Has unused/alternate code left in the code as a comment.
