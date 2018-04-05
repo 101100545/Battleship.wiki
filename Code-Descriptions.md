@@ -1,6 +1,6 @@
 Need a list of all the files, and what each file is for (description). Are some files (code or resources) not being used or not needed?
 
-# Source Code
+# Source Codes
 **DeploymentController.vb**
 
 The Deployment controller is used to control the player’s actions during the deployment stage, including the selecting the various ships and placing them on the grid provided. 
@@ -21,7 +21,7 @@ Responsible for managing user input and the display state of the game (so what y
 
 This code is used to begin the game, when the game launches, it'll create the screen, load appropriate resources and keep the game running until the player requests to quit the game. 
 
-**GameResources.vb **
+**GameResources.vb**
 
 This part of the code is responsible for the loading and importing of sounds and images for the game to use. 
 
