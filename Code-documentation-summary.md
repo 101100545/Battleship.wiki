@@ -1,11 +1,11 @@
-#Code documentation summary.
+# Code documentation summary.
 <br>
 **DeploymentController.vb**
 * A module called DeploymentController which is meant to control the players actions during the deployment phase.
 * Features a public sub HandleDeploymentInput which handles the deployment phase. Explains this is used for placing and confirming the ships placement.
 * Features a private sub DoDeployClick which helps with deploying ships on the grid. Has minor explanations for code.
 * Features a public sub DrawDeployment which is said to show the grid and the ships the player can deploy. Has unused/alternate code left in the code as a comment.
-8Has a private function which is used to select ships from the selection panel.
+* Has a private function which is used to select ships from the selection panel.
 Code gives a very brief summary with what is happening and isn’t not explained very well. <br>
 **DiscoveryController.vb**
 * A module called DiscoveryController which detects inputs during the discovery phase, which is attacking using left mouse click and looking at the game menu via esc key.
