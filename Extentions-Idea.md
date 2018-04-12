@@ -6,3 +6,4 @@ In this space are brainstormed ideas that can allow the game, Battleships, to ha
 * show ship image once the ship has been destroyed instead of red blocks and showing at the end of the game - Andrew
 * change mouse icon - Yifan
 * change sound effects - Ruibo
+* change font - Chaoming
