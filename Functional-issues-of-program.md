@@ -4,7 +4,7 @@
 * Background music, gun fire and hitting the water sounds are working and are being played when appropriate. (Andrew, Nadun)
 * The tiles which has been clicked already cannot be re-clicked. (Andrew, Nadun)
 * The appropriate messages when the user or AI misses or hits occurs as planned (Andrew, Nadun)
-* When player wins the game, the player can add name to the scores list:<br>
+* When player wins the game, the player can add name to the scores list.(Yifan, Andrew)<br>
 
 
 # Features which are **NOT** functionally working
