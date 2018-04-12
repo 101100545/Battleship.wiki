@@ -14,4 +14,6 @@
 * When we placed the ships, the position in warning messages is wrong. (Yifan, Andrew, Nadun, RUIBO)
 * when the "right" rotate to place the ships is selected, since the ships are placed 3 squares away from the mouse position, the ship will go outside the grid and therefore will not allow the player to continue and play the game. (Andrew, Yifan, Nadun, RUIBO)
 * The "Play" button only works if the user selects the "life boat". any other ship, the game rejects as it believes the mouse location as placement and removes the ship and the play button until the ship is placed in a appropriate spot on the grid (Andrew, Nadun, Yifan)
-* Whenever a side gets hit will have their turn be skiped for once as the turn has to be switched everytime. (RUIBO, Nadun)  
+* Whenever a side gets hit will have their turn be skiped for once as the turn has to be switched everytime. (RUIBO, Nadun) 
+* Difficulty of AI is always set to hard (Chaoming)
+* Highscore will always reset once you close the game (Chaoming)
