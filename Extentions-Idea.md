@@ -3,5 +3,5 @@ In this space are brainstormed ideas that can allow the game, Battleships, to be
 * Show player score during game play - Andrew (need to check if it is or isn't broken code)
 * Show ship image once the ship has been destroyed instead of red blocks and showing at the end of the game - Andrew
 * Change mouse icon - Yifan
-* Add in game volume options - Ruibo
+* Add in-game volume options - Ruibo
 * Allow the user to change the font - Chaoming
