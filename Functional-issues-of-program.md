@@ -19,3 +19,4 @@
 * Highscore will always reset once you close the game (Chaoming)
 * Missing music, not all allocated music play at the right moment and is always the same tune. (Andrew)
 * Once a ship is hit, the animation shown is the splash (miss) animation. (Andrew)
+* Clicking on the same spot increases the amounts of shots fired. (Nadun)
