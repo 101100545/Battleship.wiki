@@ -17,3 +17,5 @@
 * Whenever a side gets hit will have their turn be skiped for once as the turn has to be switched everytime. (RUIBO, Nadun) 
 * Difficulty of AI is always set to hard (Chaoming)
 * Highscore will always reset once you close the game (Chaoming)
+* Missing music, not all allocated music play at the right moment and is always the same tune. (Andrew)
+* Once a ship is hit, the animation shown is the splash (miss) animation. (Andrew)
