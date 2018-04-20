@@ -1,1 +1,1 @@
-yes
+![](https://farm1.staticflickr.com/874/41571840071_54286f78b1_z.jpg)
