@@ -1,1 +1,1 @@
-![](https://farm1.staticflickr.com/874/41571840071_54286f78b1_z.jpg)
+![](https://farm1.staticflickr.com/870/41531722502_2933fa393c_z.jpg)
